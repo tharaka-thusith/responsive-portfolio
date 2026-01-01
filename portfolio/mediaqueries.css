@@ -1,0 +1,232 @@
+@media screen and (max-width: 1400px) {
+  #profile {
+    height: 83vh;
+    margin-bottom: 6rem;
+  }
+  .about-containers {
+    flex-wrap: wrap;
+  }
+  #contact,
+  #projects {
+    height: fit-content;
+  }
+  
+  #icn{
+    font-size:2.5rem;
+    color:rgb(255, 255, 255);
+    transition:0.3s;
+    margin-top:12px;
+  }
+  .titlem{
+ color: #C3DBDB;
+  background-image: linear-gradient(45deg, #C3DBDB 41%, #081F1F 99%, #112340 37%, #080d1c 83%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+}
+
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+  #hamburger-nav {
+    display: flex;
+  }
+  #experience,
+  .experience-details-container {
+    margin-top: 2rem;
+  }
+  #profile,
+  .section-container {
+    display: block;
+  }
+  .arrow {
+    display: none;
+  }
+  section,
+  .section-container {
+    height: fit-content;
+  }
+  section {
+    margin: 0 5%;
+  }
+  .section__pic-container {
+    width: 275px;
+    height: 275px;
+    margin: 0 auto 2rem;
+  }
+  .about-containers {
+    margin-top: 0;
+  }
+
+  #icn{
+    font-size:2.5rem;
+    color:rgb(255, 255, 255);
+    transition:0.3s;
+    margin-top:12px;}
+
+
+   .titlem{
+ color: #C3DBDB;
+  background-image: linear-gradient(45deg, #C3DBDB 41%, #081F1F 99%, #112340 37%, #080d1c 83%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section__text__p2 {
+   color: #f8f8ff;
+  background-image: linear-gradient(45deg, #f8f8ff 21%, #9EB0A8 96%, #5A5E5E 99%, #353536 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+}
+
+@media screen and (max-width: 600px) {
+  #contact,
+  footer {
+    height: 40vh;
+  }
+  #profile {
+    height: 80vh;
+    margin-bottom: 0;
+  }
+
+  #profile p,h1,button,img{
+    margin-top: 1.5rem;
+  }
+  article {
+    font-size: 1rem;
+  }
+  footer nav {
+    height: fit-content;
+    margin-bottom: 2rem;
+  }
+  .about-containers,
+  .contact-info-upper-container,
+  .btn-container {
+    flex-wrap: wrap;
+
+  }
+
+  .contact-info-container {
+    gap: 0.2rem;
+    margin: 1rem;
+  }
+  .contact-info-container p,
+  .nav-links li a {
+    font-size: 0.8rem;
+    padding-left:5px;
+  }
+
+  .experience-sub-title {
+    font-size: 1.25rem;
+  }
+  .logo {
+    font-size: 1.2rem;
+    font-style: bold;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0.2rem;
+    text-align: center;
+  }
+  .section__pic-container {
+    width: auto;
+    height: 20vh;
+    justify-content: center;
+  }
+
+  .section__pic-container img{
+        animation-name:animation ;
+        animation-duration:8s;
+        animation-iteration-count: infinite;
+ 
+       }
+        
+
+        @keyframes animation {
+            from { transform: translateY(0px); }
+            to { transform: translateY(32px); }
+        }
+
+  .section__text__p2 {
+    font-size: 1.25rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+  .titlem{
+     font-size: 2rem;
+     text-align: center;
+ color: #C3DBDB;
+  background-image: linear-gradient(45deg, #C3DBDB 41%, #081F1F 99%, #112340 37%, #080d1c 83%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  }
+  .text-container {
+    text-align:center;
+  }
+
+#icn{
+    font-size:2.5rem;
+    color:rgb(255, 255, 255);
+    transition:0.3s;
+    margin-top:1.5rem;
+}
+ #about .title{
+  padding-bottom:20px;
+ }  
+#hello{
+  color: #c2c2c6;
+}
+.about-containers{
+  display: flex;
+  flex-direction: column;
+}
+footer p{
+  color:cyan;
+   font-size:8px;
+}
+    
+
+
+
+
+.nav-links li a:hover,
+  .nav-links li a:active,
+  .nav-links li a:focus {
+    transform: scale(1.15);
+    color:#00FFFF;
+  }
+
+  /* section cards hover (about/projects/experience/etc.) */
+  .details-container:hover,
+  .details-container:active,
+  .details-container:focus {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #00FFFF;
+  }
+
+  /* project boxes */
+  .color-container:hover,
+  .color-container:active,
+  .color-container:focus {
+    transform: scale(1.07);
+  }
+
+  /* icon hover */
+  #icn:hover,
+  #icn:active {
+    transform: scale(1.25);
+    color:#00FFFF;
+  }
+
+ 
+
+}
+

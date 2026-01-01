@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+     <link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo"><B>THARAKA <span class="thusith">THUSITH</span></B></div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo"><b>THARAKA THUSITH</b></div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/profile-pic3.png" alt="Tharaka Thusith dp" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1" id="hello">Hello, I'm</p>
+        <h1 class="titlem">Tharaka Thusith</h1>
+        <p class="section__text__p2">UI/UX Developer</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-1"
+            onclick="window.open('./assets/Tharaka-Thusith.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'" id="contactbtn">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <a href="https://github.com/tharaka-thusith"><i class='bx bxl-github' undefined id="icn" ></i></a>
+          <a href="https://www.linkedin.com/in/tharaka-thusith-352b06250/"><i class='bx bxl-linkedin-square' undefined id="icn"></i></a>
+            <a href="https://www.figma.com/@tharaka01"><i class='bx bxl-figma'undefined id="icn"></i></a>
+          
+<!--          
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/'"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/tharaka-thusith'"
+          /> -->
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <!-- <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/about-pic.png"
+            alt="Profile picture"
+            class="about-pic"
+          /> -->
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>E-Certificate</h3>
+             <a href="./assets/Web_Design_for_Beginners_E-Certificate.pdf"><p>Web Designing for beginer UOM</p></a> <p>Frontend Development UOM</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Education</h3>
+              <p>B.Sc. Physical Scince EUSL</p>
+            
+                <p>Computer Science</p>
+                <p>Advanced mathematics</p>
+  
+            </div>
+          </div>
+          <div class="text-container">
+            <p>A motivated and dedicated B.Sc.Physical Science undergraduate at Eastern
+              University of Sri Lanka, with a strong academic foundation in computer science
+              and advanced mathematics. Possesses excellent analytical, problem-solving, and
+              technical skills,with the ability to integrate scientific knowledge into practical
+              applications.Skilled in teamwork, communication, and research, with a great
+              interest in technology-driven solutions and innovative approaches. Eager to
+              contribute to organizational growth while enhancing professional knowledge
+              and skill.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">SKILLS</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>ADBMS</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>JavaScript</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>TypeScript</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>C++</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Tools</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>wordpress</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>figma</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Photoshop</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Lightroom</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/p1.jpg"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Cake Shop UI</br>Figma</h2>
+             <p class="projectdetails">A clean bakery website UI with clear navigation, hero section, and service highlights. Card layout for cakes with distinct categories and CTAs.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/design/j8gHw0OtlM1Cp8WlXOX7qU/cake-site?node-id=4-137&t=MiB9Lhwq2lBVya2j-1'"
+              >
+                Figma
+              </button>
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/community/file/1587176626289477035'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/p2.jpg"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Cofee shop UI</br>Figma</h2>
+           <p class="projectdetails"> This is a modern, responsive UI/UX design for an online coffee shop. It features a hero banner, service highlights, product offerings, and a detailed footer, ensuring seamless viewing on mobile and desktop devices.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://github.com/'"
+              >
+               Figma
+              </button>
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/community/file/1585571910779817118'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/p3.JPG"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Responsive cofee shop</br>HTML|CSS</h2>
+            <p class="projectdetails">Responsive website built with A HTML, CSS, and JS website with a fixed header, animated hero, product and testimonial sections, mobile menu toggle, and modern layouts using grid, media queries, and transitions.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://github.com/tharaka-thusith/mobile-responsive-Cofee-shop-website-.git'"
+              >
+                Github
+              </button>
+        
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://mobile-responsive-cofee-shop-websit.vercel.app/'"
+              >
+                Live Demo
+              </button>
+            </div>
+            
+          </div>
+<!--gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg-->
+ 
+
+        </div>
+      </div>
+
+
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/Untitled-1.jpg"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Donate App UI</br>Figma</h2>
+             <p class="projectdetails">A modern donation app UI and wireframe showcasing user login, categories, preset amounts, payment methods, and a simple, intuitive flow for effortless charity contributions.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/design/0Xf9adwYLXHj8H0p4hG54s/Untitled?node-id=0-1&t=zbaLPNA9OYlOgawA-1'"
+              >
+                Figma
+              </button>
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/community/file/1587786656407203493'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+
+            <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/p4.jpg"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Movie Searcher</br>HTML|CSS|JS|API</h2>
+             <p class="projectdetails">Movie Searcher is a modern web app using the OMDb API to fetch movie details instantly with a clean UI, responsive design, and smooth interaction.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://github.com/'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://movie-searcher-swart.vercel.app/'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+
+            <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/p6.jpg"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Burger Shop UI</br>Figma</h2>
+            <p class="projectdetails">A modern burger shop mobile app UI featuring clean layouts, product previews, customization options, seamless navigation, secure checkout, and an intuitive ordering experience.</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/design/Lq4vMFB91jAbseE92Laz5K/Untitled?node-id=0-1&t=xamrGXa48sfXCBy3-1'"
+              >
+               Figma
+              </button>
+              <button
+                class="btn btn-color-1"
+                onclick="location.href='https://www.figma.com/proto/Lq4vMFB91jAbseE92Laz5K/Untitled?page-id=0%3A1&node-id=41-13&p=f&viewport=3149%2C1057%2C0.5&t=GWQAR1tfOF9EMIbL-1&scaling=scale-down&content-scaling=fixed'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+
+          
+          </div>
+      </div>
+
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:www.tharaka01.2000@gmail.com">www.tharaka01.2000@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/tharaka-thusith-352b06250/">LinkedIn</a></p>
+        </div>
+
+        <div class="contact-info-container">
+          <img
+            src="./assets/phone.png"
+            alt="Phone icon"
+            class="icon contact-icon"
+          />
+          <p><a href="tel:+94714319533">+94714319533</a></p>
+        </div>
+
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#profile">Home</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p> &#169; 2025 Tharaka Thusith. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
